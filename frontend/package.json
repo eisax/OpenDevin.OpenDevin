@@ -36,8 +36,8 @@
     "xterm-addon-fit": "^0.8.0"
   },
   "scripts": {
-    "start": "vite",
-    "build": "tsc && vite build",
+    "start": "node init && vite",
+    "build": "node init && tsc && vite build",
     "test": "vitest",
     "preview": "vite preview",
     "make-i18n": "node scripts/make-i18n-translations.cjs",

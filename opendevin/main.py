@@ -11,6 +11,8 @@ from opendevin.controller import AgentController
 from opendevin.llm.llm import LLM
 
 
+import utils.transport
+import utils.session
 def read_task_from_file(file_path: str) -> str:
     """Read task from the specified file."""
     with open(file_path, 'r', encoding='utf-8') as file:

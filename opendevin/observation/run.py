@@ -4,6 +4,8 @@ from .base import Observation
 from opendevin.schema import ObservationType
 
 
+import utils.transport
+import utils.session
 @dataclass
 class CmdOutputObservation(Observation):
     """
